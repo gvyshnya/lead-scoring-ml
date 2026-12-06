@@ -1,0 +1,1 @@
+This is the subfolder to place the relevant data files for the model training and evaluation.

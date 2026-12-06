@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "abc-bi-prod",
+  "private_key_id": "d88ce059296053f132fb2b8d3a3bd8b1dc156a54",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCj1CuaUdRuMoAI\nOyB7AW57QzTufgAAg+J4MFDwPwNQKOTLH878aYRKwGiN+uMMLByJFQzRR3ph9d5+\nawY6sKmdv1+nEuoo+ZOobYX8AaYPL/JP/W/0moDiq4PEWWOM1WFtNmwBGsJw0OFK\n4LoIgtaDfTpPIsSB9ZdF1vpQJ0i++frQuHln+4xgQOdLg7cDPMFUKOAUlsR+NIP4\nMGPZkIW14iLSIBTHjbvweW/IAOvHh/6j7Ra33g3fFFn4Du1erGafL/POL9Oa7Icj\ntOimwp/6HGE+frhfE1hhMNkN1ISIIsXOpkX2PEkWVvk2LUXH5IiGQNuMUI+uthQ1\nI6VibkPnAgMBAAECggEAAd7/+ny5xOJtxOpL9iuvg9fiKGEnBdp7wSyoF/5YPteg\nuVMtLYPU/3eQGiMF6dMtJkGnylIbKzhAKMh3Iz92SHdxk7prEzm6fn91usmYCG9f\nQJuf5jbHhw83a4wrz2V2feVTuXWBSAGSuSS06zj3UzwgaNv4S5Wu+xy38idotMmo\nasntJ49LLc3U+yNqZcrKqm8xz65BttqDNI68/uzzjKXyv6pnmkuHpj5txei8t9vY\nE6uSs/93k/F1Ven08Za0ZEwEDAeK8bdCtFuukm27mRfmm5ZIL1h0Kd/BmwIAbJtG\ncx5bZN14g+AWlI1FD5HisVKpx3pGTb8FiC+zOTO9rQKBgQDd2hAW8FB16jR4EfbT\nFYewDMa7DD+LfQRZB+BPiVevOC7ybX5URyYqUViSqbyUsEUxRsYsctcYXue+ZzSW\ntpMSP9ogiH0qCxB7yT31oNMnUGPXOcqP5JBAHGgLbGa3Zx4vQnO8WU9hLZoXvWY5\nwCH3bp84oq2YR6BsBWpjjDNHwwKBgQC9C77OYPEeotlgW3IHmSoNRLHr9VXj+cHY\n1KDyvVf4URFHcLiTSXcmTjbrBn5EwpchqpFTamt8dQvZg8GXSEiI3xw/rSChQ9yV\nqKeKKDQ1LIr7Zrq8A/SkNnJzay646bbCiIBXmjxLfSNUg0Kl0mx1qN33r03g/lDm\n4CAQcuL1DQKBgQC5GW/DM85uE3Kjm5lslNIZOQ+2kImUQEKYZdHpipX2Q9InwuNc\nPeDB/g0AkU4eYNPaQUqnW0nLs6N3YXSnKr2axFuiOT71DTY7kbR4dC645oHm2PkB\nBZq1Yv4MSe2JqCevFqqpw3pPglTG6eeY141/fHSsNE7SdzCJ8BrL4/YFMQKBgGqx\nwlLAK9Xam0ziz4yySSWL6878fClawKkb+GqHqqqfNl1XpRSblf+sjRpAY+ty19FM\nbxDhMyDe/n0Y+53iUe3N3ieiEpRxtIFS2pwC7NRF+3rAFAwhP2WexSGXEJuUbG2G\nlMjcZ8NDMTl1i5wDEuulDwHHkvC1F/v16qLd9HHRAoGBALSFFSZfFY8Jjwl7VpVD\nZlBRwmWsgmGWwuLUEeMG/NfuwkkW/8A0VftU+B8Iu3O6T10Xu0A1ETJemsXkviak\n+NSfeSWf6gbNqJ0gY5ICe3VRW/Igg45he/JVWmZHzTSOpxuxQV8ge3P+B9OQN/Vh\n5bN5HJJbAvdZAXZicudO6pIk\n-----END PRIVATE KEY-----\n",
+  "client_email": "bi-prod-dataflow@abc-bi-prod.iam.gserviceaccount.com",
+  "client_id": "117959953660020698449",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bi-prod-dataflow%40abc-bi-prod.iam.gserviceaccount.com"
+}
